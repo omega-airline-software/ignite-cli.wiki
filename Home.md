@@ -1,0 +1,1 @@
+![logo](https://raw.githubusercontent.com/omega-airline-software/ignite-cli/master/images/Icon.png)
